@@ -59,7 +59,7 @@ Using a common password is risky, but it is even more common to re-use passwords
 
 __Do not reuse passwords across accounts.__
 
-Unique passwords can mean the difference between someone listening to music your Spotify and writing emails in your named, gaining access to your bank account and posing as you to ask your Facebook friends for money.
+Unique passwords can mean the difference between someone listening to music on your Spotify and writing emails in your name, gaining access to your bank account and posing as you to ask your Facebook friends for money.
 
 This warning is possibly more important than awareness of the most common passwords - I had to include it.
 
