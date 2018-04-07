@@ -7,7 +7,7 @@ Make your passwords secure, and keep them that way!
 
 ### Do you re-use passwords across multiple accounts?
 * __DO NOT RE-USE PASSWORDS ACROSS ACCOUNTS. *Full stop. Don't do it.*__
-* Seriously. I'll come over there and shake some sense into you. Come on, son.
+* Seriously.
 * Password conventions can help you remember as many unique passwords as you want. I'll tell you how to set one up.
 
 ### Do you know about 2-Factor Authentication?
@@ -42,17 +42,21 @@ If you'd like to see the longer version of how to create a good password, check 
 
 
 ### Password Length Is Most Important
-Use a  MINIMUM of 8 characters, my minimum is 12. <br>
+The common minimum for password length is 8 characters, I recommend a minimum length of 12. <br>
+
 One way to break passwords is brute force. There are a *lot* of character combinations and they just try each one. Depending on length, this can take a very small or *ASTRONOMICALLY ENORMOUS* period of time.The time it would take an average computer to try all combinations of 16 letters and numbers is __44 Million Years.__
 
 
 ### Character Diversity
-The majority of passwords in leak files today use just letters and and numbers, buck this trend to make your password *obscenely* less likely to be brute forced. The time it would take an average computer to try all combinations of 16 letters, numbers and symbols is __about than 9 times larger than the current age of the universe.__
+The majority of passwords in leak files today use only letters and and numbers. Buck this trend to make your password *obscenely* less likely to be brute forced. The time it would take an average 2018 computer to generate all combinations of 16 letters, numbers and symbols is __about than 9 times larger than the current age of the universe.__
 
 
 
 ### Passwords Should NEVER Contain Biographical Information Or Anything Easily Found Online
-Do NOT include the name of your hometown, High School, pets, etc. Why brute force from all possibilities when instead you can harvest common biographical information? My [BEWGor Script](https://github.com/berzerk0/BEWGor) can generate millions of passwords based on this easily found information.
+
+Never include the name of your hometown, High School, pets, etc. in your passwords.
+
+ Why would a cracker brute force from all possibilities when instead they could harvest common biographical information? My [BEWGor Script](https://github.com/berzerk0/BEWGor) can generate millions of passwords based on this easily found information. If it can generate that password based on your dog's name and the house number of your childhood home, so can anyone else.
 
 
 # More Password/Identity Security Measures

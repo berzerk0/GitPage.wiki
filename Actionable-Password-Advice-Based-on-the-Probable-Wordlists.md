@@ -8,7 +8,7 @@
 
 ## Overview
 
-This document will show *why* you need a unique, secure password. It then will describe what the *least* unique passwords have in common, and why they are catnip for password cracking software. Finally, I'll show you how to create a more unique password that buck the trends while still being memorable.
+This document will show *why* you need a unique, secure password. It then will describe what the *least* unique passwords have in common, and why they are catnip for password cracking software. Finally, I'll show you how to create a more unique password that bucks the trends while still being memorable.
 
 
 In order to get a better idea of the trends of secure and insecure passwords, I ran a portion of my [Probable Wordlists](https://github.com/berzerk0/Probable-Wordlists) through [DigiNinja's Pipal](https://digi.ninja/projects/pipal.php) analysis tool.
@@ -34,7 +34,7 @@ You might share the list with a few friends, or you might revisit the list the n
 We have a lot to worry about, and not spending days worrying about password security is hardly a personal failure.
 
 
-It's possible that the only time syou think about how secure or unique your passwords are, or even consider password security as a whole, is when you hear about leaks. A headline will appear talking about how a record-breaking breach resulted passwords blasted all over the internet. Experts appear and tell us that foreign governments and gangs are after our information and that the sky is falling. You might get concerned for an afternoon, but what else can be done? We know that identity theft happens, but that's what the protections at our banks are for - right? They've got it all under control, of course! Surely, the sky isn't really falling - why not leave this problem to "the cybersecurity people?"
+It's possible that the only times you think about how secure or unique your passwords are, or even consider password security as a whole, is when you hear about leaks. A headline will appear talking about how a record-breaking breach resulted in passwords blasted all over the internet. Experts appear and tell us that foreign governments and gangs are after our information and that the sky is falling. You might get concerned for an afternoon, but what else can be done? We know that identity theft happens, but that's what the protections at our banks are for - right? They've got it all under control, of course! Surely, the sky isn't really falling - why not leave this problem to "the cybersecurity people?"
 
 
 The truth of the matter is that "the cybersecurity people" are working hard to make the internet a safer place. Security is a complex problem, however, and everyone can play a role. User participation in cybersecurity measures need not be intense or even difficult. We can find parallels in other aspect of our lives. Allow me to create an overly dramatic analogy.
@@ -53,13 +53,13 @@ Here, the "security people" are locksmiths. They did everything they could to cr
 
 ### Actionable, Data-Supported Advice
 
-I did say the analogy was going to be overly dramatic, but I hope the implications are clear. __The best security systems can be defeated if you are careless.__ You don't have to become a certified cybersecurity expert, but a little bit of effort can make a *huge* difference here. Use the right password generation techniques and it will be *astronomically* harder for anyone to brute force your password.
+I did say the analogy was going to be overly dramatic, but I hope the implications are clear. __The best security systems can be defeated the user is careless.__ You don't have to become a certified cybersecurity expert, but small changes can make a *huge* difference. If you use the right password generation techniques, it will be *astronomically* harder for anyone to brute force your password.
 
 
- Armed with [DigiNinja's Pipal](https://github.com/digininja/pipal), I performed an analysis on the list of the Top 32 Million Most Common Passwords. This isn't the largest list in the repository, but it is sizable enough to encompass notable trends. Pipal provided valuable data to interpret and chart, These findings provide actionable, data-supported information that is useful to everyone, even if your passwords weren't on the list.
+ Armed with [DigiNinja's Pipal](https://github.com/digininja/pipal), I performed an analysis on the list of the Top 32 Million Most Common Passwords. This isn't the largest list in the repository, but it is sizable enough to encompass notable trends. Pipal provided valuable data to interpret and chart. These findings provide actionable, data-supported information that is useful to everyone, even if your passwords weren't on the list.
 
 
-Passwords included in this analysis appeared at least 10 times in the [Probable Wordlists](https://github.com/berzerk0/Probable-Wordlists) __Rev 1.2__ Files of the Probable-Worl
+Passwords included in this analysis appeared at least 10 times in the [Probable Wordlists](https://github.com/berzerk0/Probable-Wordlists) __Rev 1.2__ Files.
 
 
 ## Results
@@ -67,7 +67,7 @@ Passwords included in this analysis appeared at least 10 times in the [Probable 
 Advice based on data from each analysis are included on the charts themselves.
 
 
-![Length](https://github.com/berzerk0/GitPage/blob/gh-pages/images/Length_Trends.png)
+![Length](https://raw.githubusercontent.com/berzerk0/GitPage/gh-pages/images/Length_Trends.png)
 <br>
 
 ![Chars Used](https://raw.githubusercontent.com/berzerk0/GitPage/gh-pages/images/Characters_Used.png)
@@ -78,12 +78,12 @@ Advice based on data from each analysis are included on the charts themselves.
 
 ### The Power of Hashcat and Other Cracking Tools
 
-No password is uncrackable, period. <br>
+No password is uncrackable. <br>
 
 Modern password cracking tools are very powerful.
 However, a password that is strong, unique and bucks common trends will be the hardest to guess via brute force masking and dictionary attacks.
 
-The logic here is simple: if your password isn't on an attacker's wordlist, it cannot be guessed via dictionary attack. If your password doesn't match the common patterns it will take a brute force attack much longer to reach it.
+The logic here is simple: if your password isn't on an attacker's wordlist, it cannot be guessed via dictionary attack. If your password doesn't match the common patterns, it will take a brute force attack much longer to guess it.
 
 Let's look at an example: `password17`
 <br>
@@ -91,16 +91,16 @@ Let's look at an example: `password17`
 If a password cracker is brute forcing passwords using a pattern of eight lowercase letters followed by 2 digits then our password is going to be guessed. A simple brute force attack starts at `aaaaaaaa00` and covers all possibilities until it gets to `zzzzzzzz99`. Along the way, it will land on `password17`. This might not happen quickly, but it will happen.
 
 
- Software like Hashcat has the ability to use hybrid attacks that combine a dictionary and a brute force mask. If this dictionary + mask attack was using a list of the most common passwords and appending a 2 digit number on to the end, then `password17` doesn't stand a chance! At the number 2 most common password, it would take just 117 guesses *(all 2 digit numbers appended to the No. 1 most common password + 17 guesses using password)* to hit the bull's eye. Keep in mind that this does not mean a cracker is manually typing in `password00`, `password01`, `password02`, until they get a hit. An algorithm, often accelerated by a GPU performs this process in milliseconds.
+ Software like Hashcat has the ability to use hybrid attacks that combine a dictionary and a brute force mask. If this dictionary plus mask attack was using a list of the most common passwords and appending a 2 digit number on to the end, then `password17` doesn't stand a chance! At the number 2 most common password, it would take just 117 guesses *(all 2 digit numbers appended to the No. 1 most common password + 17 guesses using password)* to hit the bull's eye. Keep in mind that this does not mean a cracker is manually typing in `password00`, `password01`, `password02`, until they get a hit. An algorithm, often accelerated by a GPU, performs this process in milliseconds.
 
 
- The dictionary word + numbers format is very common, and guessing password candidates that match this pattern may be one of the first strategies a cracker might employ. The ability to append numbers at the end of words is included in the Hashcat default "rule" set. Rules create mutations of wordlist items that are used in a dictionary attack, and will create candidates based on strategies like swapping every letter `S` for a `$` and other common substitutions.
+ The dictionary word plus numbers format is very common, and guessing password candidates that match this pattern may be one of the first strategies a cracker might employ. The ability to append numbers at the end of words is included in the Hashcat default "rule" set. Rules create mutations of wordlist items that are used in a dictionary attack, and will create candidates based on strategies like swapping every letter `S` for a `$` and other common substitutions.
 
 
-This mutation functionality may render passwords that may *appear* to be secure due to character choice and character order easily guessable. `password` can be mutated into something like `P@$$w0rd` - which some password "strength" algorithms might rate as strong. It's got capital and lowercase letters, special characters and numbers! How couldn't it be secure?! Well, easily.
+This mutation functionality may render passwords that may *appear* to be secure due to character choice and character order easily guessable. `password` can be mutated into something like `P@$$w0rd` - which some password "strength" algorithms might rate as strong. It's got capital and lowercase letters, special characters and numbers! How could it not be secure?! Well, easily.
 
 
-The l33tspeak phenomenon has been around for some time now, and it doesn't take a Nobel prize winner to guess that `s` can be swapped for `$`. Theoretically, almost \@ny $3nt3nc3 c@n b3 \\/\\/r1tt3n 1n 1337 and still be legible. If you can read that, then you can figure out how to write a a rule to create mutations yourself. (If you couldn't read it, the l33t section reads *"any sentence can be written in leet"*)
+The l33tspeak phenomenon has been around for some time now, and it doesn't take a Nobel Prize winner to guess that `s` can be swapped for `$`. Theoretically, almost @ny $3nt3nc3 c@n b3 \\/\\/r1tt3n 1n 1337 and still be legible. If you can read that, then you can figure out how to write a a rule to create mutations yourself. (If you couldn't read it, the l33t section reads *"any sentence can be written in leet"*)
 
 
 Mutations of dictionary words and other common passwords are easy to guess, and shouldn't form your entire password.
@@ -115,7 +115,7 @@ When we are done, it will be statistically much harder to guess. However, __don'
 
 Starting password: `noodle`
 
-* About 90% of passwords used SOLELY lowercase letters and numbers. 47% used lowercase letters alone.
+* About 90% of passwords used *soley* lowercase letters and numbers. 47% used lowercase letters alone.
 
 `noodle17`
 
@@ -142,11 +142,11 @@ Character order matters!
 * The most "natural" way to include a capital letter is to capitalize the first letter of the dictionary word. Don't let that be your only capital! If it's natural for you, it would be natural for the crackers as well.
 
 
-We began with started with `noodle`, and ended up with `-Noodle-17-SOUP-`, which includes  lowercase letters, numbers, capital letters (and not only at the beginning) and "friendly" special characters. Not all systems allow for things like spaces, stars, and ampersands to be part of a password. This results in the very infrequent use of these characters in passwords. This is due to the handling of the password systems themselves, which might use some special characters for control.
+We started with `noodle`, and ended up with `-Noodle-17-SOUP-`, which includes  lowercase letters, numbers, capital letters (and not only at the beginning) and "friendly" special characters. Not all systems allow for things like spaces, stars, and ampersands to be part of a password. This results in the very infrequent use of these characters in passwords. This is due to the handling of the password systems themselves, which might use some special characters for control.
 
 
 
-`-Noodle-17-SOUP` is much harder to crack than `noodle`, and is even harder to crack than `n00dl3$0UP` which might be mutated out of dictionary words.
+`-Noodle-17-SOUP-` is much harder to crack than `noodle`, and is even harder to crack than `n00dl3$0UP` which might be mutated out of dictionary words.
 
 
 <br>
