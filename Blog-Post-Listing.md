@@ -1,6 +1,4 @@
-Here's where I put little bits of writing that don't belong in CTF-Writeups or How-To-Guides.
-
-<br>
+Sometimes I write things. Here's some of them.
 
 | Date | Title | Description |
 |------|-------|-------|
